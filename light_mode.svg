@@ -1,27 +1,81 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720">
-<style>text{font-family:Consolas,"Courier New",monospace;font-size:16px;white-space:pre}.muted{fill:#57606a}.label{fill:#cf222e}.value{fill:#0550ae}.green{fill:#1a7f37}.purple{fill:#8250df}.white{fill:#24292f}</style>
-<rect width="1000" height="720" rx="16" fill="#f6f8fa"/>
-<text x="24" y="32" class="white">avinash@pandey ─────────────────────────────────────────────────────────────</text>
-<text x="24" y="64" class="label">OS:</text><text x="190" y="64" class="muted">....................................</text><text x="570" y="64" class="value">Windows 11, Fedora, Android 14</text>
-<text x="24" y="92" class="label">Uptime:</text><text x="190" y="92" class="muted">.................................</text><text x="570" y="92" class="value">19 years, 9 months, 24 days</text>
-<text x="24" y="120" class="label">Current occupation:</text><text x="250" y="120" class="muted">....................</text><text x="570" y="120" class="value">Surviving B.Tech Biotech degree</text>
-<text x="24" y="148" class="label">Host:</text><text x="190" y="148" class="muted">..................................</text><text x="570" y="148" class="value">Personal workstation</text>
-<text x="24" y="176" class="label">IDE:</text><text x="190" y="176" class="muted">...................................</text><text x="570" y="176" class="value">VS Code, CLion, PyCharm</text>
-<text x="24" y="220" class="purple">Languages.Programming:</text><text x="265" y="220" class="muted">...............</text><text x="570" y="220" class="value">C, C++, Python, R, SQL</text>
-<text x="24" y="248" class="purple">Tools:</text><text x="265" y="248" class="muted">........................................</text><text x="570" y="248" class="value">Azure, Git, GitHub, Arduino, Raspberry Pi</text>
-<text x="24" y="292" class="purple">Hobbies.Software:</text><text x="265" y="292" class="muted">...................</text><text x="570" y="292" class="value">FC 25, Assetto Corsa Competizione</text>
-<text x="24" y="320" class="purple">Hobbies.Hardware:</text><text x="265" y="320" class="muted">..................</text><text x="570" y="320" class="value">Arduino, Raspberry Pi, hardware repair</text>
-<text x="24" y="348" class="purple">Hobbies.Physical:</text><text x="265" y="348" class="muted">...................</text><text x="570" y="348" class="value">Swimming, badminton, football</text>
-<text x="24" y="390" class="muted">─ About ────────────────────────────────────────────────────────────────────</text>
-<text x="24" y="418" class="label">Focus:</text><text x="190" y="418" class="muted">........................................</text><text x="570" y="418" class="value">biotechnology, bioinformatics, practical tools</text>
-<text x="24" y="446" class="label">Building:</text><text x="190" y="446" class="muted">....................................</text><text x="570" y="446" class="value">projects that solve real problems</text>
-<text x="24" y="474" class="muted">─ Work under progress ────────────────────────────────────────────────────</text>
-<text x="24" y="502" class="green">Budget Tracking:</text><text x="240" y="502" class="muted">................</text><text x="570" y="502" class="value">Laptop and mobile app</text>
-<text x="24" y="530" class="green">BioRoute:</text><text x="240" y="530" class="muted">........................</text><text x="570" y="530" class="value">Bioinformatics / biotech tool</text>
-<text x="24" y="574" class="muted">─ Contact ────────────────────────────────────────────────────────────────</text>
-<text x="24" y="602" class="label">Email:</text><text x="190" y="602" class="muted">........................................</text><text x="570" y="602" class="value">avipan9288@gmail.com</text>
-<text x="24" y="630" class="label">LinkedIn:</text><text x="190" y="630" class="muted">...............................</text><text x="570" y="630" class="value">linkedin.com/in/avinash-pandey-95b8b4372</text>
-<text x="24" y="674" class="muted">─ GitHub Stats ───────────────────────────────────────────────────────────</text>
-<text x="24" y="702" class="label">Repos:</text><text x="110" y="702" class="value">4</text><text x="180" y="702" class="label">Stars:</text><text x="265" y="702" class="value">0</text><text x="335" y="702" class="label">Followers:</text><text x="470" y="702" class="value">1</text><text x="570" y="702" class="label">GitHub:</text><text x="680" y="702" class="value">github.com/Avi-199LH</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-label="Avinash Pandey, biotechnology student">
+<style>text{font-family:Consolas,'DejaVu Sans Mono','Courier New',monospace;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="999" height="579" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="34" cy="30" r="6.5" fill="#ff5f56"/>
+<circle cx="56" cy="30" r="6.5" fill="#ffbd2e"/>
+<circle cx="78" cy="30" r="6.5" fill="#27c93f"/>
+<text x="112" y="35" fill="#1a7f37" font-size="16" font-weight="bold">avinash@pandey</text>
+<text x="246" y="35" fill="#59636e" font-size="15" >~ biotech + bioinformatics</text>
+<line x1="1" y1="56" x2="999" y2="56" stroke="#d0d7de"/>
+<text x="28" y="100" fill="#953800" font-size="15" >Studying</text>
+<text x="136" y="100" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="100" fill="#0a3069" font-size="15" >B.Tech Biotechnology, 2nd year</text>
+<text x="28" y="130" fill="#953800" font-size="15" >Focus</text>
+<text x="136" y="130" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="130" fill="#0a3069" font-size="15" >Bioinformatics, practical tools</text>
+<text x="28" y="160" fill="#953800" font-size="15" >Building</text>
+<text x="136" y="160" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="160" fill="#0a3069" font-size="15" >Budget Tracking app, BioRoute</text>
+<text x="28" y="206" fill="#953800" font-size="15" >Languages</text>
+<text x="136" y="206" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="206" fill="#0a3069" font-size="15" >C, C++, Python, R, SQL</text>
+<text x="28" y="236" fill="#953800" font-size="15" >Tools</text>
+<text x="136" y="236" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="236" fill="#0a3069" font-size="15" >Azure, Git, Arduino, Raspberry Pi</text>
+<text x="28" y="266" fill="#953800" font-size="15" >Editors</text>
+<text x="136" y="266" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="266" fill="#0a3069" font-size="15" >VS Code, CLion, PyCharm</text>
+<text x="28" y="296" fill="#953800" font-size="15" >OS</text>
+<text x="136" y="296" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="296" fill="#0a3069" font-size="15" >Windows 11, Fedora, Android 14</text>
+<text x="28" y="342" fill="#953800" font-size="15" >Gaming</text>
+<text x="136" y="342" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="342" fill="#0a3069" font-size="15" >FC 25, Assetto Corsa Competizione</text>
+<text x="28" y="372" fill="#953800" font-size="15" >Hardware</text>
+<text x="136" y="372" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="372" fill="#0a3069" font-size="15" >Arduino, Raspberry Pi, repairs</text>
+<text x="28" y="402" fill="#953800" font-size="15" >Sports</text>
+<text x="136" y="402" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="402" fill="#0a3069" font-size="15" >Swimming, badminton, football</text>
+<text x="28" y="448" fill="#953800" font-size="15" >LinkedIn</text>
+<text x="136" y="448" fill="#59636e" font-size="15" >.........</text>
+<text x="222" y="448" fill="#0a3069" font-size="15" >in/avinash-pandey-95b8b4372</text>
+<rect x="588" y="76" width="184" height="76" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="604" y="112" fill="#1f2328" font-size="26" font-weight="bold">5</text>
+<text x="604" y="136" fill="#59636e" font-size="12.5" >Repositories</text>
+<rect x="784" y="76" width="184" height="76" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="800" y="112" fill="#1f2328" font-size="26" font-weight="bold">1</text>
+<text x="800" y="136" fill="#59636e" font-size="12.5" >Stars</text>
+<rect x="588" y="164" width="184" height="76" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="604" y="200" fill="#1f2328" font-size="26" font-weight="bold">1</text>
+<text x="604" y="224" fill="#59636e" font-size="12.5" >Followers</text>
+<rect x="784" y="164" width="184" height="76" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="800" y="200" fill="#1f2328" font-size="26" font-weight="bold">38</text>
+<text x="800" y="224" fill="#59636e" font-size="12.5" >Contributions, 1 year</text>
+<rect x="588" y="252" width="380" height="118" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="604" y="278" fill="#1f2328" font-size="14" font-weight="bold">Languages in my repositories</text>
+<rect x="604.0" y="292" width="225.4" height="9" fill="#3fb950"/>
+<circle cx="608" cy="322" r="4.5" fill="#3fb950"/>
+<text x="618" y="326" fill="#59636e" font-size="12" >Python 65%</text>
+<rect x="829.4" y="292" width="78.9" height="9" fill="#58a6ff"/>
+<circle cx="726" cy="322" r="4.5" fill="#58a6ff"/>
+<text x="736" y="326" fill="#59636e" font-size="12" >TypeScript 23%</text>
+<rect x="908.3" y="292" width="41.8" height="9" fill="#d2a8ff"/>
+<circle cx="844" cy="322" r="4.5" fill="#d2a8ff"/>
+<text x="854" y="326" fill="#59636e" font-size="12" >HTML 12%</text>
+<rect x="950.2" y="292" width="1.2" height="9" fill="#f78166"/>
+<circle cx="608" cy="346" r="4.5" fill="#f78166"/>
+<text x="618" y="350" fill="#59636e" font-size="12" >Dockerfile 0%</text>
+<rect x="951.3" y="292" width="0.5" height="9" fill="#e3b341"/>
+<circle cx="726" cy="346" r="4.5" fill="#e3b341"/>
+<text x="736" y="350" fill="#59636e" font-size="12" >Mako 0%</text>
+<rect x="588" y="382" width="380" height="138" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="604" y="408" fill="#1f2328" font-size="14" font-weight="bold">Newest projects</text>
+<text x="604" y="438" fill="#1a7f37" font-size="15" >›</text>
+<text x="622" y="438" fill="#0a3069" font-size="14" >omics-structure-platform</text>
+<text x="604" y="466" fill="#1a7f37" font-size="15" >›</text>
+<text x="622" y="466" fill="#0a3069" font-size="14" >Sterilization_Defense</text>
+<text x="604" y="494" fill="#1a7f37" font-size="15" >›</text>
+<text x="622" y="494" fill="#0a3069" font-size="14" >Personal-Portfolio-</text>
+<text x="28" y="556" fill="#59636e" font-size="13" >On GitHub since 2025  |  updates automatically</text>
 </svg>
