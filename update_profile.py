@@ -146,8 +146,9 @@ def draw(data, c):
     # Right: languages
     panel(588, 252, 380, 118)
     text(604, 278, "Languages in my repositories", "text", 14, 'font-weight="bold"')
-    top_languages = sorted(data["languages"].items(), key=lambda kv: -kv[1])[:5]
     total = sum(data["languages"].values())
+    top_languages = sorted(data["languages"].items(), key=lambda kv: -kv[1])[:5]
+    top_languages = [(name, size) for name, size in top_languages if size >= total * 0.01]
     if total:
         x = 604.0
         for i, (name, size) in enumerate(top_languages):
