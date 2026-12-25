@@ -50,7 +50,7 @@
 <text x="604" y="200" fill="#f0f6fc" font-size="26" font-weight="bold">1</text>
 <text x="604" y="224" fill="#8b949e" font-size="12.5" >Followers</text>
 <rect x="784" y="164" width="184" height="76" rx="10" fill="#161b22" stroke="#30363d"/>
-<text x="800" y="200" fill="#f0f6fc" font-size="26" font-weight="bold">38</text>
+<text x="800" y="200" fill="#f0f6fc" font-size="26" font-weight="bold">39</text>
 <text x="800" y="224" fill="#8b949e" font-size="12.5" >Contributions, 1 year</text>
 <rect x="588" y="252" width="380" height="118" rx="10" fill="#161b22" stroke="#30363d"/>
 <text x="604" y="278" fill="#f0f6fc" font-size="14" font-weight="bold">Languages in my repositories</text>
@@ -63,12 +63,6 @@
 <rect x="908.3" y="292" width="41.8" height="9" fill="#d2a8ff"/>
 <circle cx="844" cy="322" r="4.5" fill="#d2a8ff"/>
 <text x="854" y="326" fill="#8b949e" font-size="12" >HTML 12%</text>
-<rect x="950.2" y="292" width="1.2" height="9" fill="#f78166"/>
-<circle cx="608" cy="346" r="4.5" fill="#f78166"/>
-<text x="618" y="350" fill="#8b949e" font-size="12" >Dockerfile 0%</text>
-<rect x="951.3" y="292" width="0.5" height="9" fill="#e3b341"/>
-<circle cx="726" cy="346" r="4.5" fill="#e3b341"/>
-<text x="736" y="350" fill="#8b949e" font-size="12" >Mako 0%</text>
 <rect x="588" y="382" width="380" height="138" rx="10" fill="#161b22" stroke="#30363d"/>
 <text x="604" y="408" fill="#f0f6fc" font-size="14" font-weight="bold">Newest projects</text>
 <text x="604" y="438" fill="#3fb950" font-size="15" >›</text>
