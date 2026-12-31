@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-label="Building in public">
+<style>text{font-family:Consolas,'DejaVu Sans Mono','Courier New',monospace;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="959" height="231" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="30" y="46" fill="#1f2328" font-size="22" font-weight="bold">Building in public</text>
+<line x1="30" y1="64" x2="930" y2="64" stroke="#d0d7de"/>
+<text x="30" y="100" fill="#1f2328" font-size="15">A ship in harbor is safe, but that is not what ships are</text>
+<text x="30" y="122" fill="#1f2328" font-size="15">built for.</text>
+<text x="30" y="150" fill="#59636e" font-size="12.5">— John A. Shedd</text>
+<text x="30" y="182" fill="#953800" font-size="14" font-weight="bold">Focus:</text>
+<text x="92" y="182" fill="#0a3069" font-size="14">Python · TypeScript · HTML</text>
+<text x="30" y="210" fill="#59636e" font-size="12.5">Built so the work, and what comes next, are easy to find.</text>
+<line x1="600" y1="64" x2="600" y2="216" stroke="#d0d7de"/>
+<rect x="628" y="78" width="302" height="124" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="699.4" cy="185.0" r="1.51" fill="#1a7f37"/>
+<circle cx="780.4" cy="107.5" r="1.81" fill="#1a7f37"/>
+<circle cx="866.8" cy="107.5" r="3.20" fill="#1a7f37"/>
+<circle cx="910.0" cy="169.5" r="2.47" fill="#1a7f37"/>
+<circle cx="915.4" cy="154.0" r="2.11" fill="#1a7f37"/>
+<text x="920" y="196" fill="#59636e" font-size="10.5" text-anchor="end">one dot per day, sized by commits</text>
+</svg>

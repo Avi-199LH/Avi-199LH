@@ -50,7 +50,7 @@
 <text x="604" y="200" fill="#1f2328" font-size="26" font-weight="bold">1</text>
 <text x="604" y="224" fill="#59636e" font-size="12.5" >Followers</text>
 <rect x="784" y="164" width="184" height="76" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="800" y="200" fill="#1f2328" font-size="26" font-weight="bold">46</text>
+<text x="800" y="200" fill="#1f2328" font-size="26" font-weight="bold">47</text>
 <text x="800" y="224" fill="#59636e" font-size="12.5" >Contributions, 1 year</text>
 <rect x="588" y="252" width="380" height="118" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="604" y="278" fill="#1f2328" font-size="14" font-weight="bold">Languages in my repositories</text>
