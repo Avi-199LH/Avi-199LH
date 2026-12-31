@@ -229,7 +229,7 @@ def draw_stats(data, c):
     tiles = [
         (f"{data.get('contributions', 0):,}", "contributions this year"),
         (f"{sum(1 for count in days if count):,}", "days with a commit"),
-        (f"{data.get('repos', 0):,}", "public repositories"),
+        (f"{len(data.get('galaxy', [])):,}", "project repositories"),
         (f"{data.get('stars', 0):,}", "stars earned"),
         (f"{data.get('followers', 0):,}", "followers"),
     ]
@@ -255,6 +255,7 @@ def draw_stats(data, c):
         top = languages[:5]
         rest = total - sum(size for _, size in top)
         slices = list(top) + ([("Other", rest)] if rest else [])
+        tints = COLOURS[: len(top)] + [c["muted"]]
 
         out.append(
             f'<clipPath id="bar"><rect x="30" y="182" width="900" height="14" '
@@ -265,7 +266,7 @@ def draw_stats(data, c):
             span = 900 * size / total
             out.append(
                 f'<rect x="{x:.1f}" y="182" width="{span:.1f}" height="14" '
-                f'fill="{COLOURS[index % len(COLOURS)]}" clip-path="url(#bar)"/>'
+                f'fill="{tints[index]}" clip-path="url(#bar)"/>'
             )
             x += span
 
@@ -273,7 +274,7 @@ def draw_stats(data, c):
         for index, (name, size) in enumerate(slices):
             out.append(
                 f'<circle cx="{x + 5:.1f}" cy="{218}" r="4.5" '
-                f'fill="{COLOURS[index % len(COLOURS)]}"/>'
+                f'fill="{tints[index]}"/>'
             )
             out.append(
                 f'<text x="{x + 16:.1f}" y="222" fill="{c["muted"]}" '
