@@ -278,14 +278,14 @@
 <text x="34" y="192" fill="#8a97b4" font-size="10.5" letter-spacing="2">ARMS</text>
 <circle cx="40" cy="214" r="4" fill="#ffc08a"/>
 <text x="54" y="218" fill="#e8eefc" font-size="12">Python</text>
-<text x="196" y="218" fill="#8a97b4" font-size="12" text-anchor="end">61%</text>
+<text x="196" y="218" fill="#8a97b4" font-size="12" text-anchor="end">60%</text>
 <circle cx="40" cy="238" r="4" fill="#cfe0ff"/>
 <text x="54" y="242" fill="#e8eefc" font-size="12">TypeScript</text>
-<text x="196" y="242" fill="#8a97b4" font-size="12" text-anchor="end">25%</text>
+<text x="196" y="242" fill="#8a97b4" font-size="12" text-anchor="end">24%</text>
 <circle cx="40" cy="262" r="4" fill="#ffffff"/>
 <text x="54" y="266" fill="#e8eefc" font-size="12">HTML</text>
 <text x="196" y="266" fill="#8a97b4" font-size="12" text-anchor="end">9%</text>
 <circle cx="40" cy="286" r="4" fill="#ffc08a"/>
 <text x="54" y="290" fill="#e8eefc" font-size="12">JavaScript</text>
-<text x="196" y="290" fill="#8a97b4" font-size="12" text-anchor="end">5%</text>
+<text x="196" y="290" fill="#8a97b4" font-size="12" text-anchor="end">7%</text>
 </svg>
