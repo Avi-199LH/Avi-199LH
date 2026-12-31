@@ -24,9 +24,15 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Save only if something changed
         run: |
-          git add README.md dark_mode.svg light_mode.svg
+          git add README.md *.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update profile card"
+          # Two runs can finish together (a push and the schedule), and the
+          # loser is rejected. Rebase onto whatever landed first and retry.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
           git push
