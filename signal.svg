@@ -369,5 +369,5 @@
 <rect x="202" y="94" width="13" height="13" rx="3.5" fill="#39d353" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="3.3s" begin="0.9s" repeatCount="indefinite"/></rect>
 <rect x="202" y="94" width="13" height="13" rx="3.5" fill="#39d353" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="4.0s" begin="1.8s" repeatCount="indefinite"/></rect>
 <text x="26" y="20" fill="#8a97b4" font-size="11" letter-spacing="2">SIGNAL · LAST 52 WEEKS</text>
-<text x="26" y="212" fill="#56627d" font-size="11">49 contributions. Animated, not playable — a README cannot run code.</text>
+<text x="26" y="212" fill="#56627d" font-size="11">50 contributions. Animated, not playable — a README cannot run code.</text>
 </svg>
