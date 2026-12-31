@@ -33,7 +33,7 @@ ABOUT = [
 
 # Used when a repository has no description on GitHub.
 DESCRIPTIONS = {
-    "omics-structure-platform": "Turns a list of genes into pathways and 3D protein structures",
+    "omics-structure-platform": "Name a substrate and a product, get the pathway, the enzymes and the map",
     "Sterilization_Defense": "A tower-defense game about microbes and sterilization",
 }
 # ---------------------------------------------------------------------------
