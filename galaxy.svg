@@ -268,7 +268,7 @@
 <ellipse cx="640" cy="215" rx="124.7" ry="54.9" fill="none" stroke="#1a2437" stroke-width="0.7"/>
 <g><circle r="7.2" fill="#fff3e0" opacity="0.10"/><circle r="2.4" fill="#fff3e0"/><text x="0" y="19.4" fill="#e8eefc" font-size="11.5" text-anchor="middle">GroCrop_App</text><animateMotion dur="40s" repeatCount="indefinite" begin="-18.4s" path="M 515.3,215.0 a 124.7,54.9 0 1,0 249.3,0 a 124.7,54.9 0 1,0 -249.3,0"/></g>
 <ellipse cx="640" cy="215" rx="157.3" ry="69.2" fill="none" stroke="#1a2437" stroke-width="0.7"/>
-<g><circle r="7.2" fill="#ffd9ab" opacity="0.10"/><circle r="2.4" fill="#ffd9ab"/><text x="0" y="19.4" fill="#e8eefc" font-size="11.5" text-anchor="middle">Personal-Portfolio-</text><animateMotion dur="54s" repeatCount="indefinite" begin="-41.1s" path="M 482.7,215.0 a 157.3,69.2 0 1,0 314.7,0 a 157.3,69.2 0 1,0 -314.7,0"/></g>
+<g><circle r="7.2" fill="#ffc08a" opacity="0.10"/><circle r="2.4" fill="#ffc08a"/><text x="0" y="19.4" fill="#e8eefc" font-size="11.5" text-anchor="middle">Personal-Portfolio-</text><animateMotion dur="54s" repeatCount="indefinite" begin="-41.1s" path="M 482.7,215.0 a 157.3,69.2 0 1,0 314.7,0 a 157.3,69.2 0 1,0 -314.7,0"/></g>
 <ellipse cx="640" cy="215" rx="190.0" ry="83.6" fill="none" stroke="#1a2437" stroke-width="0.7"/>
 <g><circle r="7.2" fill="#ffc08a" opacity="0.10"/><circle r="2.4" fill="#ffc08a"/><text x="0" y="19.4" fill="#e8eefc" font-size="11.5" text-anchor="middle">omics-structure-platform</text><animateMotion dur="68s" repeatCount="indefinite" begin="-20.5s" path="M 450.0,215.0 a 190.0,83.6 0 1,0 380.0,0 a 190.0,83.6 0 1,0 -380.0,0"/></g>
 <text x="34" y="52" fill="#8a97b4" font-size="11" letter-spacing="2">REPO GALAXY</text>
@@ -278,14 +278,14 @@
 <text x="34" y="192" fill="#8a97b4" font-size="10.5" letter-spacing="2">ARMS</text>
 <circle cx="40" cy="214" r="4" fill="#ffc08a"/>
 <text x="54" y="218" fill="#e8eefc" font-size="12">Python</text>
-<text x="196" y="218" fill="#8a97b4" font-size="12" text-anchor="end">64%</text>
+<text x="196" y="218" fill="#8a97b4" font-size="12" text-anchor="end">61%</text>
 <circle cx="40" cy="238" r="4" fill="#cfe0ff"/>
 <text x="54" y="242" fill="#e8eefc" font-size="12">TypeScript</text>
-<text x="196" y="242" fill="#8a97b4" font-size="12" text-anchor="end">27%</text>
+<text x="196" y="242" fill="#8a97b4" font-size="12" text-anchor="end">25%</text>
 <circle cx="40" cy="262" r="4" fill="#ffffff"/>
 <text x="54" y="266" fill="#e8eefc" font-size="12">HTML</text>
-<text x="196" y="266" fill="#8a97b4" font-size="12" text-anchor="end">8%</text>
+<text x="196" y="266" fill="#8a97b4" font-size="12" text-anchor="end">9%</text>
 <circle cx="40" cy="286" r="4" fill="#ffc08a"/>
-<text x="54" y="290" fill="#e8eefc" font-size="12">CSS</text>
-<text x="196" y="290" fill="#8a97b4" font-size="12" text-anchor="end">&lt;1%</text>
+<text x="54" y="290" fill="#e8eefc" font-size="12">JavaScript</text>
+<text x="196" y="290" fill="#8a97b4" font-size="12" text-anchor="end">5%</text>
 </svg>
