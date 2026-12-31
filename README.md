@@ -3,6 +3,9 @@
 </h1>
 
 <p align="center">
+  <a href="https://avi-199lh.github.io/Personal-Portfolio-/">
+    <img src="https://img.shields.io/badge/My%20portfolio-D8AB3C?style=for-the-badge&logo=githubpages&logoColor=black" alt="Open my portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/avinash-pandey-95b8b4372">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -10,6 +13,19 @@
     <img src="https://img.shields.io/badge/Play%20my%20game-3FB950?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play Sterilization Defense" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Avi-199LH&style=for-the-badge&color=3FB950&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+### 🌐 My portfolio
+
+<!-- Recorded from the live site by .github/workflows/portfolio-preview.yml
+     whenever the site changes. -->
+<p align="center">
+  <a href="https://avi-199lh.github.io/Personal-Portfolio-/">
+    <img src="portfolio.gif" width="840" alt="A short recording of my portfolio: a portrait made of DNA letters, a globe of projects, and the contact page" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://avi-199lh.github.io/Personal-Portfolio-/"><b>avi-199lh.github.io/Personal-Portfolio-</b></a>
 </p>
 
 ---

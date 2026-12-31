@@ -1,0 +1,46 @@
+name: Update portfolio preview
+
+on:
+  schedule:
+    - cron: "43 * * * *"     # every hour; records only when the site has changed
+  workflow_dispatch:          # adds a "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency: portfolio-preview
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: See whether the site has changed
+        id: site
+        run: |
+          set -euo pipefail
+          base=https://avi-199lh.github.io/Personal-Portfolio-
+          for f in index.html style.css data.js main.js globe.js portrait.js; do
+            curl -fsSL --retry 3 "$base/$f"
+          done | sha256sum | cut -d' ' -f1 > portfolio.sha
+          if git diff --quiet -- portfolio.sha; then echo "changed=false"; else echo "changed=true"; fi >> "$GITHUB_OUTPUT"
+      - name: Record the preview
+        if: steps.site.outputs.changed == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm install --no-save --no-package-lock playwright@1.66.1
+          npx playwright install --with-deps chromium
+          node portfolio_preview.js
+      - name: Save it
+        if: steps.site.outputs.changed == 'true'
+        run: |
+          git add portfolio.gif portfolio.sha
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update portfolio preview"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          git push
