@@ -330,6 +330,12 @@ def _seeded(text, salt=0):
     return value / 0xFFFFFFFF
 
 
+def _percent(size, total):
+    """A share, never rounded down to a bare 0%."""
+    share = 100 * size / total
+    return "&lt;1%" if 0 < share < 0.5 else f"{share:.0f}%"
+
+
 def draw_galaxy(data):
     width, height = 960, 420
     cx, cy = 620, 215
@@ -439,7 +445,7 @@ def draw_galaxy(data):
             # the label oscillate between two positions and settle back on
             # the overlap it started with.
             text_y += -15 if text_y <= clash[2] else 15
-        text_y = min(max(text_y, 160), 404)
+        text_y = min(max(text_y, 26), 404)
         placed.append((left, right, text_y))
 
         out.append(
@@ -458,7 +464,9 @@ def draw_galaxy(data):
     )
     out.append(
         f'<text x="34" y="112" fill="{SPACE["muted"]}" font-size="13">'
-        f'{total_stars:,} stars \u00b7 {len(repos)} repositories</text>'
+        f'{total_stars:,} star{"" if total_stars == 1 else "s"} \u00b7 '
+        f'{len(repos)} '
+        f'{"repository" if len(repos) == 1 else "repositories"}</text>'
     )
     out.append(
         f'<text x="34" y="134" fill="{SPACE["faint"]}" font-size="11.5">'
@@ -482,7 +490,7 @@ def draw_galaxy(data):
         if total_bytes:
             out.append(
                 f'<text x="196" y="{y}" fill="{SPACE["muted"]}" font-size="12" '
-                f'text-anchor="end">{100 * size / total_bytes:.0f}%</text>'
+                f'text-anchor="end">{_percent(size, total_bytes)}</text>'
             )
 
     return (
