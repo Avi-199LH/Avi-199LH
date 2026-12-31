@@ -49,21 +49,14 @@ build small tools that close the gap — and the occasional game.
 
 ### 📊 GitHub
 
+<!-- These numbers used to come from github-readme-stats and
+     github-profile-trophy. Both stopped loading and left broken images on
+     the page, so update_profile.py draws this card from the GitHub API
+     instead and nothing here depends on a service that can disappear. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Avi-199LH&show_icons=true&hide_border=true&theme=github_dark&title_color=3fb950&icon_color=3fb950">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Avi-199LH&show_icons=true&hide_border=true&theme=default&title_color=1a7f37&icon_color=1a7f37" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Avi-199LH&layout=compact&hide_border=true&theme=github_dark&title_color=3fb950&icon_color=3fb950">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avi-199LH&layout=compact&hide_border=true&theme=default&title_color=1a7f37&icon_color=1a7f37" alt="Most used languages" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Avi-199LH&theme=darkhub&no-frame=true&column=7&margin-w=8">
-    <img src="https://github-profile-trophy.vercel.app/?username=Avi-199LH&theme=flat&no-frame=true&column=7&margin-w=8" alt="GitHub trophies" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Avi-199LH/Avi-199LH/main/dark_stats.svg">
+    <img alt="GitHub at a glance: contributions, days with a commit, repositories, stars and followers, with a bar of the languages I write" src="https://raw.githubusercontent.com/Avi-199LH/Avi-199LH/main/light_stats.svg">
   </picture>
 </p>
 

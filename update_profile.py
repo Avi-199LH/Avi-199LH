@@ -208,6 +208,93 @@ def draw(data, c):
 # ---------------------------------------------------------------------------
 
 
+def draw_stats(data, c):
+    """The numbers GitHub knows about me, drawn here instead of fetched.
+
+    This used to be three images from github-readme-stats and
+    github-profile-trophy. They stopped loading and left three broken-image
+    icons on the page, so the card draws its own numbers from the same API
+    the rest of this file uses.
+    """
+    width, height = 960, 248
+    out = []
+
+    out.append(
+        f'<text x="30" y="46" fill="{c["text"]}" font-size="22" '
+        f'font-weight="bold">GitHub at a glance</text>'
+    )
+    out.append(f'<line x1="30" y1="64" x2="930" y2="64" stroke="{c["line"]}"/>')
+
+    days = [count for week in data.get("weeks", []) for count in week]
+    tiles = [
+        (f"{data.get('contributions', 0):,}", "contributions this year"),
+        (f"{sum(1 for count in days if count):,}", "days with a commit"),
+        (f"{data.get('repos', 0):,}", "public repositories"),
+        (f"{data.get('stars', 0):,}", "stars earned"),
+        (f"{data.get('followers', 0):,}", "followers"),
+    ]
+    for index, (number, label) in enumerate(tiles):
+        x = 30 + index * 180
+        out.append(
+            f'<rect x="{x}" y="80" width="170" height="78" rx="10" '
+            f'fill="{c["panel"]}" stroke="{c["line"]}"/>'
+        )
+        out.append(
+            f'<text x="{x + 85}" y="118" fill="{c["accent"]}" font-size="26" '
+            f'font-weight="bold" text-anchor="middle">{number}</text>'
+        )
+        out.append(
+            f'<text x="{x + 85}" y="140" fill="{c["muted"]}" font-size="10.5" '
+            f'text-anchor="middle">{escape(label)}</text>'
+        )
+
+    # The language bar, in bytes of code, which is what the API reports.
+    languages = sorted(data.get("languages", {}).items(), key=lambda kv: -kv[1])
+    total = sum(size for _, size in languages)
+    if total:
+        top = languages[:5]
+        rest = total - sum(size for _, size in top)
+        slices = list(top) + ([("Other", rest)] if rest else [])
+
+        out.append(
+            f'<clipPath id="bar"><rect x="30" y="182" width="900" height="14" '
+            f'rx="7"/></clipPath>'
+        )
+        x = 30.0
+        for index, (_, size) in enumerate(slices):
+            span = 900 * size / total
+            out.append(
+                f'<rect x="{x:.1f}" y="182" width="{span:.1f}" height="14" '
+                f'fill="{COLOURS[index % len(COLOURS)]}" clip-path="url(#bar)"/>'
+            )
+            x += span
+
+        x = 30.0
+        for index, (name, size) in enumerate(slices):
+            out.append(
+                f'<circle cx="{x + 5:.1f}" cy="{218}" r="4.5" '
+                f'fill="{COLOURS[index % len(COLOURS)]}"/>'
+            )
+            out.append(
+                f'<text x="{x + 16:.1f}" y="222" fill="{c["muted"]}" '
+                f'font-size="11.5">'
+                f"{escape(shorten(name, 12))} {_percent(size, total)}</text>"
+            )
+            # 16 for the dot, the text itself, then a clear gap before the next.
+            legend = f"{shorten(name, 12)} {_percent(size, total)}"
+            x += 16 + len(legend) * 6.9 + 26
+
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" '
+        f'height="{height}" viewBox="0 0 {width} {height}" role="img" '
+        f'aria-label="GitHub statistics for {escape(USER)}">\n'
+        f'<style>text{{font-family:ui-monospace,"SFMono-Regular",Menlo,'
+        f"monospace}}</style>\n"
+        f'<rect width="{width}" height="{height}" rx="14" fill="{c["bg"]}" '
+        f'stroke="{c["line"]}"/>\n' + "\n".join(out) + "\n</svg>\n"
+    )
+
+
 def wrap(text, limit):
     """Break text into lines of at most `limit` characters, on word bounds."""
     lines, line = [], ""
@@ -315,7 +402,7 @@ def draw_quote(data, c):
 
 STAR_TINTS = ["#cfe0ff", "#ffffff", "#fff3e0", "#ffd9ab", "#ffc08a"]
 SPACE = dict(bg="#05070e", deep="#0a1020", line="#1c2638", text="#e8eefc",
-             muted="#8a97b4", faint="#56627d")
+             muted="#8a97b4", faint="#56627d", orbit="#1a2437")
 
 
 def _seeded(text, salt=0):
@@ -338,7 +425,7 @@ def _percent(size, total):
 
 def draw_galaxy(data):
     width, height = 960, 420
-    cx, cy = 620, 215
+    cx, cy = 640, 215
     out = []
 
     repos = sorted(
@@ -371,24 +458,23 @@ def draw_galaxy(data):
             f'opacity="{opacity:.2f}"/>'
         )
 
-    # The repositories, on a loose spiral.
+    # The repositories, in orbit.
     #
-    # Position comes from rank, not from a free scatter, so that everything
-    # lands inside the picture: with five repositories a scatter put half of
-    # them past the edge. The brightest sits nearest the core and the rest
-    # wind outwards, which is also the right reading -- the best-known work
-    # is at the centre.
-    radius_x, radius_y = 292, 150
+    # Each one rides its own ellipse around the core, slowest on the outside,
+    # the way a real system turns. The orbit comes from rank rather than a
+    # free scatter so every star stays inside the picture, and the brightest
+    # work sits nearest the centre.
+    #
+    # The motion is SMIL inside the SVG. GitHub strips JavaScript from a
+    # README but renders this, so the page moves without running any code.
     count = len(repos)
-    labelled = []
 
     for index, repo in enumerate(repos):
-        jitter = _seeded(repo["name"], 2)
-        fraction = (index + 0.55) / max(count, 1)
-        angle = fraction * 7.4 + jitter * 0.75
-        reach = 0.22 + 0.74 * fraction
-        x = cx + radius_x * reach * math.cos(angle)
-        y = cy + radius_y * reach * math.sin(angle)
+        rank = index / max(count - 1, 1)
+        orbit_x = 92 + 98 * rank
+        orbit_y = orbit_x * 0.44
+        period = 26 + 14 * index          # outer orbits take longer
+        phase = _seeded(repo["name"], 5)  # so they do not set off together
 
         share = (repo["stars"] / brightest) if brightest else 0
         size = 2.4 + 5.6 * (share ** 0.5)
@@ -396,61 +482,40 @@ def draw_galaxy(data):
             int(_seeded(repo["language"] or repo["name"], 3) * len(STAR_TINTS))
         ]
 
-        out.append(
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{size * 3.0:.1f}" '
-            f'fill="{tint}" opacity="0.10"/>'
+        # The ellipse, as two half-arcs, and the faint ring it travels on.
+        path = (
+            f"M {cx - orbit_x:.1f},{cy:.1f} "
+            f"a {orbit_x:.1f},{orbit_y:.1f} 0 1,0 {2 * orbit_x:.1f},0 "
+            f"a {orbit_x:.1f},{orbit_y:.1f} 0 1,0 {-2 * orbit_x:.1f},0"
         )
         out.append(
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{size:.1f}" fill="{tint}"/>'
+            f'<ellipse cx="{cx}" cy="{cy}" rx="{orbit_x:.1f}" '
+            f'ry="{orbit_y:.1f}" fill="none" stroke="{SPACE["orbit"]}" '
+            f'stroke-width="0.7"/>'
         )
-        if index < 6:
-            labelled.append((x, y, size, repo))
 
-    # Labels, nudged apart. Two stars landing near each other wrote their
-    # names over one another, which is worse than either name missing.
-    placed: list[tuple[float, float, float]] = []  # left, right, y
-
-    for x, y, size, repo in labelled:
+        # The label rides with the star, centred underneath it. Beside the
+        # star it ran off the canvas on the outward swing; underneath, its
+        # width is split either side and the widest name still fits.
         label = shorten(repo["name"], 24)
         if repo["stars"]:
             label += f"  \u2605 {repo['stars']:,}"
 
-        # Keep the text on the canvas: a star on the right half labels to
-        # its left, one on the left half labels to its right.
-        to_the_left = x > cx
-        anchor = "end" if to_the_left else "start"
-        text_x = x - (size + 9) if to_the_left else x + (size + 9)
-        text_x = min(max(text_x, 324), 944)
-
-        # Monospace, so the width is the character count times the advance.
-        span = len(label) * 6.9
-        left = text_x - span if to_the_left else text_x
-        right = text_x if to_the_left else text_x + span
-
-        text_y = y + 4
-        for _ in range(8):
-            clash = next(
-                (
-                    other
-                    for other in placed
-                    if abs(other[2] - text_y) < 13
-                    and left < other[1] + 6
-                    and right > other[0] - 6
-                ),
-                None,
+        star = [
+            f'<circle r="{size * 3.0:.1f}" fill="{tint}" opacity="0.10"/>',
+            f'<circle r="{size:.1f}" fill="{tint}"/>',
+        ]
+        if index < 6:
+            star.append(
+                f'<text x="0" y="{size + 17:.1f}" fill="{SPACE["text"]}" '
+                f'font-size="11.5" text-anchor="middle">{escape(label)}</text>'
             )
-            if clash is None:
-                break
-            # Away from the clash, not towards it. Nudging towards it made
-            # the label oscillate between two positions and settle back on
-            # the overlap it started with.
-            text_y += -15 if text_y <= clash[2] else 15
-        text_y = min(max(text_y, 26), 404)
-        placed.append((left, right, text_y))
 
         out.append(
-            f'<text x="{text_x:.1f}" y="{text_y:.1f}" fill="{SPACE["text"]}" '
-            f'font-size="11.5" text-anchor="{anchor}">{escape(label)}</text>'
+            f"<g>{''.join(star)}"
+            f'<animateMotion dur="{period}s" repeatCount="indefinite" '
+            f'begin="-{phase * period:.1f}s" path="{path}"/>'
+            f"</g>"
         )
 
     # Heading
@@ -634,6 +699,7 @@ def write(data):
     for filename, colours in THEMES.items():
         save(filename, draw(data, colours))
         save(filename.replace("mode", "quote"), draw_quote(data, colours))
+        save(filename.replace("mode", "stats"), draw_stats(data, colours))
 
     # One version of each of these: space is dark in both themes, and the
     # contribution grid is GitHub's own green on dark either way.
