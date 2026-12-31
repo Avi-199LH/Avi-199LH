@@ -273,11 +273,11 @@
 <circle cx="844.5" cy="278.2" r="2.4" fill="#ffc08a"/>
 <text x="638.0" y="263.8" fill="#e8eefc" font-size="11.5" text-anchor="end">Sterilization_Defense  ★ 1</text>
 <text x="483.9" y="213.0" fill="#e8eefc" font-size="11.5" text-anchor="start">GroCrop_App</text>
-<text x="720.2" y="160.0" fill="#e8eefc" font-size="11.5" text-anchor="end">Personal-Portfolio-</text>
+<text x="720.2" y="132.5" fill="#e8eefc" font-size="11.5" text-anchor="end">Personal-Portfolio-</text>
 <text x="833.1" y="282.2" fill="#e8eefc" font-size="11.5" text-anchor="end">omics-structure-platform</text>
 <text x="34" y="52" fill="#8a97b4" font-size="11" letter-spacing="2">REPO GALAXY</text>
 <text x="34" y="86" fill="#e8eefc" font-size="26" font-weight="bold">@Avi-199LH</text>
-<text x="34" y="112" fill="#8a97b4" font-size="13">1 stars · 4 repositories</text>
+<text x="34" y="112" fill="#8a97b4" font-size="13">1 star · 4 repositories</text>
 <text x="34" y="134" fill="#56627d" font-size="11.5">Each star is a repository, sized by its stars.</text>
 <text x="34" y="192" fill="#8a97b4" font-size="10.5" letter-spacing="2">ARMS</text>
 <circle cx="40" cy="214" r="4" fill="#ffc08a"/>
@@ -291,5 +291,5 @@
 <text x="196" y="266" fill="#8a97b4" font-size="12" text-anchor="end">10%</text>
 <circle cx="40" cy="286" r="4" fill="#fff3e0"/>
 <text x="54" y="290" fill="#e8eefc" font-size="12">Dockerfile</text>
-<text x="196" y="290" fill="#8a97b4" font-size="12" text-anchor="end">0%</text>
+<text x="196" y="290" fill="#8a97b4" font-size="12" text-anchor="end">&lt;1%</text>
 </svg>
