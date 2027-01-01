@@ -363,12 +363,12 @@
 <rect x="842" y="62" width="13" height="13" rx="3.5" fill="#161b22"/>
 <rect x="842" y="78" width="13" height="13" rx="3.5" fill="#161b22"/>
 <rect x="842" y="94" width="13" height="13" rx="3.5" fill="#39d353"/>
-<rect x="842" y="110" width="13" height="13" rx="3.5" fill="#0e4429"/>
+<rect x="842" y="110" width="13" height="13" rx="3.5" fill="#006d32"/>
 <g transform="translate(26,173)"><animateTransform attributeName="transform" type="translate" values="26,173; 831,173; 26,173" dur="18s" repeatCount="indefinite"/><path d="M 0,-9 L 7,7 L 0,3 L -7,7 Z" fill="#58a6ff"/><path d="M 0,-9 L 0,3 L -7,7 Z" fill="#1f6feb"/><circle cx="0" cy="0" r="2" fill="#cfe0ff"/></g>
 <g transform="translate(26,173)"><animateTransform attributeName="transform" type="translate" values="26,173; 831,173; 26,173" dur="18s" repeatCount="indefinite"/><rect x="-1.5" y="-18" width="3" height="9" rx="1.5" fill="#79c0ff"><animate attributeName="y" values="-18;-139" dur="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" dur="1.4s" repeatCount="indefinite"/></rect></g>
 <rect x="186" y="94" width="13" height="13" rx="3.5" fill="#39d353" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></rect>
 <rect x="202" y="94" width="13" height="13" rx="3.5" fill="#39d353" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="3.3s" begin="0.9s" repeatCount="indefinite"/></rect>
 <rect x="202" y="94" width="13" height="13" rx="3.5" fill="#39d353" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="4.0s" begin="1.8s" repeatCount="indefinite"/></rect>
 <text x="26" y="20" fill="#8a97b4" font-size="11" letter-spacing="2">SIGNAL · LAST 52 WEEKS</text>
-<text x="26" y="212" fill="#56627d" font-size="11">91 contributions. Animated, not playable — a README cannot run code.</text>
+<text x="26" y="212" fill="#56627d" font-size="11">100 contributions. Animated, not playable — a README cannot run code.</text>
 </svg>

@@ -16,6 +16,6 @@
 <circle cx="866.8" cy="107.5" r="2.75" fill="#1a7f37"/>
 <circle cx="910.0" cy="169.5" r="2.17" fill="#1a7f37"/>
 <circle cx="915.4" cy="154.0" r="3.20" fill="#1a7f37"/>
-<circle cx="915.4" cy="169.5" r="2.02" fill="#1a7f37"/>
+<circle cx="915.4" cy="169.5" r="2.44" fill="#1a7f37"/>
 <text x="920" y="196" fill="#59636e" font-size="10.5" text-anchor="end">one dot per day, sized by commits</text>
 </svg>
